@@ -1,0 +1,10 @@
+node_modules
+dist
+
+# Private material. This repo is public.
+specs/
+plans/
+.env
+.env.*
+AGENTS.md
+CLAUDE.md
